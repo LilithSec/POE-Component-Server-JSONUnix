@@ -1,6 +1,6 @@
 Revision history for POE-Component-Server-JSONUnix
 
-0.3.0   ?/?
+0.3.0   2026-12-26/19:15
         - Add call_many to Client and BlockingClient, for sending the one
           request to a number of servers at once.
         - BlockingClient timeouts are no longer up to a second short when a
